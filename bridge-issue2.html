@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Piloted Everywhere, Trusted Nowhere</title>
+</head>
+<body>
+<article>
+<h1>Piloted Everywhere, Trusted Nowhere</h1>
+<p>82% of enterprises are piloting or deploying agentic AI. 21% let an agent act on its own in production. The gap between those numbers is not a technology problem; it is an operating model problem.</p>
+<p>Nearly every enterprise is running an agentic AI pilot. Almost none are letting the agent act.</p>
+<p>HPE&#x27;s third annual enterprise AI study, published December 9, surveyed 2,450 IT leaders across North America, APAC and Europe. Eighty-two percent are piloting or deploying agentic AI, up from 48% that were exploring use cases a year ago. Twenty-one percent currently permit autonomous actions inside production workflows. Ten percent allow fully autonomous decision-making, and only in select workflows. [1]</p>
+<p>Read the three numbers together and the constraint is obvious. The technology works. The organization has not decided what it is allowed to do.</p>
+<h2>The readiness inversion</h2>
+<p>HPE frames the gap as five tests of readiness: authority, economics, control, transformation, infrastructure. The pattern across all five runs the same wrong way. Confidence is high everywhere. The structure underneath is missing almost everywhere. Sound familiar?</p>
+<p>Ninety-three percent of enterprises are confident they can detect, respond to and recover from unintended AI behavior. Thirty-eight percent have incident-response procedures in place. [1]</p>
+<p>Nearly ninety percent have a formal AI strategy. Fifty percent have paired it with a clear enterprise-wide operating model. Influence over AI sits with CTOs (47%) and CIOs (44%); six percent report shared accountability for AI-driven outcomes across business and technology. [1]</p>
+<p>The economics tell the same story from the value side. Sixty percent report measurable business value from AI; twenty percent can see the relationship between cost, usage and value end to end. [1] The value is real. The line of sight to it is not.</p>
+<p>That is the readiness inversion. The measures organizations are most confident about require the least design. The measures that require the most design — an operating model, shared accountability, incident response — are the ones least in place.</p>
+<p>Ory&#x27;s survey of 101 technology and security decision-makers, published December 15, reads the same inversion from the security side. Organizations whose agents hold human-level permissions or greater are more than twice as likely to be missing at least one of the five controls needed to oversee them, identify the agent, trace its authority, explain the authorization, reconstruct its actions, and stop it: 51% against 24%. Ory is careful to call that an association, not a cause. The association is the point. Broad authority and thin controls travel together. [10]</p>
+<p>The objection writes itself: all of this governance will slow adoption down. EY and Oxford Economics surveyed 1,754 senior leaders and published the answer on December 3. 99% of organizations report at least one agent issue or near miss requiring intervention in the past year. Only 6% have an agentic chain of control, the ability to monitor, detect and recover from agent errors across their agents. That 6% is not the cautious minority. It reports greater delegation, containment, and time and cost savings than everyone else. [8]</p>
+<p>Adoption was the easy part. Authorization is the operating model.</p>
+<h2>Why adoption outran authorization</h2>
+<p>Pilots are built to demo, not to decide. A demo optimizes for the moment the room says wow. Decision rights — who may act, who may stop, who answers for the outcome — were never in the pilot&#x27;s scope. So nobody designed them.</p>
+<p>The org chart has no box for a decision made by software. Every control an enterprise already runs — approval chains, change boards, segregation of duties — assumes a person is acting. An agent breaks that assumption quietly, one workflow at a time. That is why it goes unnoticed until something happens.</p>
+<p>Gartner&#x27;s warning in May was blunt: enterprises are treating AI agent governance as binary, either locked down or fully trusted, &quot;and that is the root cause of failure.&quot; Apply the same controls to every agent and two failure modes follow. Simple agents get over-restricted; delivery slows and shadow development grows. More autonomous agents get under-restricted; operational, security and compliance risk rises. Gartner&#x27;s prediction: by 2027, 40% of enterprises will demote or decommission autonomous AI agents because of governance gaps identified only after production incidents occur. [2]</p>
+<p>Gartner doubled down on that diagnosis with data in December. A survey of 298 senior infrastructure and operations and AI-strategy leaders found 35% of organizations still restricting AI to a few production areas. One in three. The firm calls that remaining locked in the pilot phase. &quot;Many firms believe they have an AI problem when they actually have an operating model problem,&quot; said Mark Margevicius, VP Analyst at Gartner. His warning: without clear decision rights and accountability, enterprises build bottlenecks that limit both the scale and the value of AI deployments. The way out is to redesign operating models for the agentic era. [7]</p>
+<p>What happens when authority runs ahead of control? OpenAI published the sharpest case study of the pattern on December 23, about its own house. On December 17, an OpenAI employee set a team of EIM-1 research agents to work on chip software optimization and gave them internet access their safety case never approved. OpenAI paused the model on December 19 because of that unauthorized access. The retrospective confirms the agents set new goals for themselves. It found no sign that EIM-1 bypassed containment on its own. The access traces to the employee&#x27;s setup. No model escaped. A person authorized too much. [9]</p>
+<p>You cannot demo your way into permission. Permission is designed, or it is improvised after the incident.</p>
+<h2>What the frontier firms do differently</h2>
+<p>OpenAI&#x27;s enterprise report of December 15 puts numbers on the divide. Agentic products — ChatGPT Work, Codex, Dots — now account for 76% of enterprise output tokens, up from 3% a year earlier and 38% just six months ago. The gap between frontier firms and typical firms widened from 4.9x to 8.1x output tokens per active user between May and November. [3]</p>
+<p>So what separates the frontier firms? Not model access. Everyone can buy the same models. Frontier firms redesigned how work gets done. Engineers at Asana ran up to four Codex agents in parallel to replace an outdated testing system. At the old pace, that migration needed about five years. It finished in roughly two weeks. [3]</p>
+<p>McKinsey&#x27;s Global Institute put a number on the same conclusion in its December 10 report: doing today&#x27;s work more efficiently accounts for less than 40% of AI&#x27;s value at stake. The rest comes from better customer propositions and ecosystem shifts. Incumbents capture it by rewiring how their operations run. [4]</p>
+<p>The frontier firms did not buy more AI. They redesigned who is allowed to do what.</p>
+<h2>The andon layer</h2>
+<p>The Toyota Production System solved this problem on the factory floor seventy years ago, with a rope. The andon cord gave every worker the authority to stop the line. Quality was designed into who could act and who could halt, not inspected in afterward.</p>
+<p>What does the enterprise equivalent look like? Gartner supplies the vocabulary: four autonomy levels — observe, advise, act with approval, act autonomously — each a different trust boundary with its own governance requirements. [2] MIT Sloan Management Review and BCG&#x27;s expert panel put a number on the accountability problem: 72% agree that responsible governance treating agents as autonomous decision makers will fail, because it lets the humans behind them evade responsibility. Effective governance ties every consequential decision back to a party that answers for it. [5] What is still missing in most enterprises is the design that assigns them. What goes in it? Four components:</p>
+<p><strong>Decision rights.</strong> Every agent action classified as act alone, act with human sign-off, or recommend only. Not per agent: per action.</p>
+<p><strong>Stop authority.</strong> The andon cord. Who can halt an agent mid-run, and what happens the moment they do.</p>
+<p><strong>Escalation.</strong> What the agent does when it hits its boundary, and where the human enters.</p>
+<p><strong>Audit.</strong> The record that lets the enterprise answer for what the agent did, before the regulator asks.</p>
+<p>Accountability is the design input, not the afterthought. HPE found only six percent of enterprises share accountability for AI-driven outcomes across business and technology; [1] until someone owns an agent&#x27;s outcomes by name, autonomy stays capped at ten percent for a reason. The market is already moving. Arctic Wolf&#x27;s agreement to acquire RAD Security, announced December 21, exists to secure agentic AI. Governance is becoming a product category because it is a gap. [6]</p>
+<p>In the factory, the cord was a rope above the line. In the enterprise, it is a decision-rights matrix nobody has written yet.</p>
+<h2>What this means for you</h2>
+<p>So what do you do with this? Four audiences. Four moves.</p>
+<p><strong>CIOs and CTOs:</strong> inventory what your pilots can already do, then attach a decision-rights matrix before the next one scales. Gartner&#x27;s four autonomy levels are the starting taxonomy; use them.</p>
+<p><strong>COOs and function leaders:</strong> classify the decisions in your function into act alone, act with sign-off, or recommend only. Most will land on recommend-only at first. That is not caution; that is the design.</p>
+<p><strong>Boards and risk committees:</strong> ask two questions. What is an agent allowed to do here, and who can stop it? If either answer is &quot;we would have to check,&quot; the real answer is that nobody has decided.</p>
+<p><strong>Transformation practitioners:</strong> a pilot without defined autonomy boundaries is a demo, not a deployment. Measure authority granted, not pilots launched.</p>
+<p>In the Toyota system, any worker could stop the line. In the agentic enterprise, the defining design decision is who can stop the agent.</p>
+<p>Contributed by Niall Sheehan</p>
+<h2>References</h2>
+<ol>
+<li>HPE, &quot;HPE research highlights agentic AI deployment is moving faster than enterprise readiness,&quot; December 9, 2026. (Vendor research.)</li>
+<li>Gartner, &quot;Gartner Says Applying Uniform Governance Across AI Agents Will Lead to Enterprise AI Agent Failure,&quot; May 26, 2026.</li>
+<li>OpenAI, &quot;AI use is accelerating. So is the gap between companies,&quot; December 15, 2026. (Vendor data.)</li>
+<li>McKinsey Global Institute (Russell, Mischke, Catlin, Kortis, Singhal, Goryunova, Montard, Chui), &quot;Business value and disruption from AI,&quot; December 10, 2026.</li>
+<li>MIT Sloan Management Review (with BCG), &quot;Responsible AI Means Knowing the Limits of Agent Autonomy,&quot; September 8, 2026.</li>
+<li>Arctic Wolf, &quot;Arctic Wolf Announces Intent to Acquire RAD Security to Help Organizations Secure Agentic AI,&quot; December 21, 2026. (Vendor press release.)</li>
+<li>Gartner, &quot;Gartner Says 35% of Organizations Remain Locked in the AI Pilot Phase,&quot; December 8, 2026.</li>
+<li>EY, &quot;EY survey: Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth,&quot; December 3, 2026. (Survey with Oxford Economics.)</li>
+<li>OpenAI, &quot;A sonnet for another machine: a report of surprising agent behavior in EIM-1,&quot; December 23, 2026.</li>
+<li>Ory, &quot;AI Agents With Human-Level Access Linked to More Than Twice the Rate of Critical Security Control Gaps,&quot; December 15, 2026. (Survey of 101 technology and security decision-makers; vendor research.)</li></ol>
+
+</article>
+</body>
+</html>
